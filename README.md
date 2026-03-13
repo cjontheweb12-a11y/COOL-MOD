@@ -1,6 +1,6 @@
 # ⚡ SuperCool v2.0 — Gorilla Tag YouTuber Mod
 > The only mod menu built specifically for content creators.
-
+made by sub to cookie master on discord
 ## 🗂️ 4 Feature Pages
 
 ### 🎬 Cinematic
