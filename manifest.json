@@ -1,0 +1,10 @@
+{
+  "manifest_version": "V1",
+  "name": "SuperCool",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/supercoolmod/gorillatag",
+  "description": "SuperCool — the ultimate YouTuber mod menu for Gorilla Tag. Speed, fly, rainbow tag, long arms, spider monkey, auto tag, ghost, no-clip, slippery & more. FREE version includes watermark.",
+  "dependencies": [
+    "BepInEx-BepInExPack_GTag-5.4.21"
+  ]
+}
